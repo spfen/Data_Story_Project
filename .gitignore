@@ -1,0 +1,18 @@
+# Virtuelle Umgebung
+.venv_data_story/
+.venv/
+venv/
+
+# Python Cache-Dateien
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Checkpoints
+.ipynb_checkpoints/
+
+# Lokale VS Code Dateien
+.vscode/
+
+# Streamlit Cache
+.streamlit/
